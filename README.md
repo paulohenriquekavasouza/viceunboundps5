@@ -80,6 +80,12 @@ with:
 
 Search the open issues first: if yours is there, add your log to it instead of opening a new one.
 
+## Check out my other mods
+
+- [ViceNativeELS](https://github.com/paulohenriquekavasouza/vicenativeels)
+- [ViceRedline](https://github.com/paulohenriquekavasouza/viceredline)
+- [ViceUnbound](https://github.com/paulohenriquekavasouza/viceunbound)
+
 ## Credits
 
 - [XS-GTA6-PS5](https://github.com/XyraL/XS-GTA6-PS5), MIT, by James St-Pierre: the code that reads and writes the
